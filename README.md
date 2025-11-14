@@ -4,7 +4,7 @@ An interactive educational tool built with React and GeoGebra's JavaScript libra
 
 ## 🔗 Live Demo
 
-[Live Link - Coming Soon]
+https://interactive-geogebralib-js.vercel.app/
 
 ## ✨ Features
 
