@@ -1,0 +1,35 @@
+.app {
+  width: 100%;
+  margin: 0;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.app h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.instructions {
+  color: #7f8c8d;
+  font-size: 16px;
+  margin-bottom: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.geogebra-container {
+  border: 3px solid #3498db;
+  border-radius: 12px;
+  padding: 10px;
+  background: #f8f9fa;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: inline-block;
+}
+
+#ggb-element {
+  border-radius: 8px;
+  overflow: hidden;
+}

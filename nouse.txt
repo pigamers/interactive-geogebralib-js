@@ -1,0 +1,24 @@
+Build an interactive triangle classification tool using GeoGebra's JavaScript library where students can:
+
+
+Measure triangle side lengths using a digital ruler
+
+Drag different triangles into the correct category boxes (Equilateral, Isosceles, or Scalene)
+
+Get instant visual feedback on their classifications
+
+Practice geometry concepts through hands-on interaction
+
+Reference: https://www.geogebra.org/m/d7qb9tjw
+
+LinkedIn Post
+
+We're looking for talented React Developers to join our team FractalHive Inc.!
+
+The Project: Build an interactive triangle classification tool using GeoGebra's JavaScript library where students can:
+Measure triangle side lengths using a digital ruler
+Drag different triangles into the correct category boxes (Equilateral, Isosceles, or Scalene)
+Get instant visual feedback on their classifications
+Practice geometry concepts through hands-on interaction
+
+
